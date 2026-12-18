@@ -2,3 +2,16 @@ C:\new\lab\obj\Debug\net11.0\lab.GeneratedMSBuildEditorConfig.editorconfig
 C:\new\lab\obj\Debug\net11.0\lab.AssemblyInfoInputs.cache
 C:\new\lab\obj\Debug\net11.0\lab.AssemblyInfo.cs
 C:\new\lab\obj\Debug\net11.0\lab.csproj.CoreCompileInputs.cache
+C:\new\lab\obj\Debug\net11.0\lab.sourcelink.json
+C:\new\lab\bin\Debug\net11.0\lab.exe
+C:\new\lab\bin\Debug\net11.0\lab.deps.json
+C:\new\lab\bin\Debug\net11.0\lab.runtimeconfig.json
+C:\new\lab\bin\Debug\net11.0\lab.runtimeconfig.dev.json
+C:\new\lab\bin\Debug\net11.0\lab.dll
+C:\new\lab\bin\Debug\net11.0\lab.pdb
+C:\new\lab\obj\Debug\net11.0\lab.dll
+C:\new\lab\obj\Debug\net11.0\refint\lab.dll
+C:\new\lab\obj\Debug\net11.0\lab.pdb
+C:\new\lab\obj\Debug\net11.0\lab.genruntimeconfig.cache
+C:\new\lab\obj\Debug\net11.0\ref\lab.dll
+C:\new\lab\obj\Debug\net11.0\lab.csproj.Up2Date
