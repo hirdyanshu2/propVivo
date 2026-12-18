@@ -1,0 +1,4 @@
+C:\new\lab\obj\Debug\net11.0\lab.GeneratedMSBuildEditorConfig.editorconfig
+C:\new\lab\obj\Debug\net11.0\lab.AssemblyInfoInputs.cache
+C:\new\lab\obj\Debug\net11.0\lab.AssemblyInfo.cs
+C:\new\lab\obj\Debug\net11.0\lab.csproj.CoreCompileInputs.cache
