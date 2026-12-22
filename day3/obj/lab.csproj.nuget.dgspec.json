@@ -1,31 +1,25 @@
 {
   "format": 1,
   "restore": {
-    "C:\\new\\lab\\lab.csproj": {}
+    "D:\\myconsole\\propVivo\\day3\\lab.csproj": {}
   },
   "projects": {
-    "C:\\new\\lab\\lab.csproj": {
+    "D:\\myconsole\\propVivo\\day3\\lab.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\new\\lab\\lab.csproj",
+        "projectUniqueName": "D:\\myconsole\\propVivo\\day3\\lab.csproj",
         "projectName": "lab",
-        "projectPath": "C:\\new\\lab\\lab.csproj",
-        "packagesPath": "C:\\Users\\student\\.nuget\\packages\\",
-        "outputPath": "C:\\new\\lab\\obj\\",
+        "projectPath": "D:\\myconsole\\propVivo\\day3\\lab.csproj",
+        "packagesPath": "C:\\Users\\acer\\.nuget\\packages\\",
+        "outputPath": "D:\\myconsole\\propVivo\\day3\\obj\\",
         "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
         "configFilePaths": [
-          "C:\\Users\\student\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+          "C:\\Users\\acer\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net11.0"
         ],
         "sources": {
-          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
