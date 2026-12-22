@@ -75,6 +75,7 @@ foreach( var entry in studentScores) {
     Console.WriteLine($"{entry.Key} : {entry.Value}");
 }
 
+Console.WriteLine("hello");
 
 
 
