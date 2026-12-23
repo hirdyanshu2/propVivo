@@ -1,6 +1,14 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
+
+static void Main(string[] args)
+{
+    var studentService = new StudentService();
+    //Query - 1 - Filter
+    // Goal- Find all CS Students
+    studentServiceService.FilterData();
+}
 public class StudentService
 {
     //In C#, a record is a special reference type (introduced in C# 9) 
@@ -47,6 +55,7 @@ public class StudentService
 
 
 }
+/*
 public class Program
 {
     public static void Main()
@@ -63,3 +72,7 @@ public class Program
         }
     }
 }
+
+*/
+
+
