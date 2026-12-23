@@ -1,1 +1,0 @@
-interface Iflyable { void Fly(); }
